@@ -67,7 +67,7 @@ nav ul li a{
 }
 
 .hero-section p{
-    margin-bottom: 350px;
+    margin-bottom: 280px;
     font-size: 22px;
 }
 
@@ -136,3 +136,184 @@ nav ul li a{
 .meet-the-speakers p{
     margin: 10px;
 }
+
+
+/* sequre you spot */
+
+.pricing .offer{
+    text-align: center;
+}
+
+.pricing .card-container .card .type{
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.pricing .card-container .card .price{
+    font-weight: bold;
+    font-size: 44px;
+    color: black;
+}
+
+.pricing .card-container .card .count{
+    font-size: 13px;
+}
+
+.pricing .card-container .card{
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    width: 300px;
+    padding: 30px;
+}
+
+.pricing .card-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+hr{
+    margin: 20px 0px;
+    color: #E5E7EB;
+}
+
+.pricing ul{
+    list-style-position: inside;
+}
+
+.pricing .card-container .card button{
+    width: 100%;
+    border: 2px solid #2563EB;
+    border-radius: 8px;
+    background-color: white;
+    height: 45px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2563EB;
+    margin: 15px 0px;
+}
+
+.pricing h2{
+    text-align: center;
+    margin-top: 40px;
+    font-weight: bold;
+    font-size: 56px;
+    color: black;
+}
+
+.pricing ul li::marker{
+    color: #2563EB;
+}
+
+.dark.card{
+    background-color: #0D1B2A;
+}
+
+.dark.card .price{
+    color: white !important;
+}
+
+.dark.card .type{
+    color: #93C5FD;
+}
+
+.dark.card button{
+    background-color: #2563EB !important;
+    color: white !important;
+}
+
+
+
+.dark.card ul li{
+    color: white !important;
+}
+
+.card ul li{
+    line-height: 200%;
+}
+
+
+/* AI */
+.schedule h2 {
+    text-align: center;
+    margin-top: 60px;
+    font-weight: bold;
+    font-size: 56px;
+    color: #111827;
+}
+
+.schedule .subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 18px;
+    color: #6B7280;
+}
+
+.schedule .card-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.schedule .card {
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    width: 320px;
+    padding: 30px;
+    background: #ffffff;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.schedule .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.schedule .card .day {
+    font-weight: bold;
+    font-size: 22px;
+    color: #2563EB;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.schedule ul {
+    list-style: none;
+    padding: 0;
+}
+
+.schedule ul li {
+    margin: 12px 0;
+    font-size: 15px;
+    color: #374151;
+    position: relative;
+    padding-left: 20px;
+}
+
+.schedule ul li::before {
+    content: "•";
+    color: #2563EB;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.schedule .highlight {
+    background: linear-gradient(135deg, #1D4ED8, #3B82F6);
+    color: white;
+}
+
+.schedule .highlight .day {
+    color: #FACC15;
+}
+
+.schedule .highlight ul li {
+    color: #F9FAFB;
+}
+
+
+/* AI end */

@@ -325,6 +325,7 @@ footer .container{
     max-width: 1500px;
     height: 100%;
     align-items: center;
+    margin: auto;
 }
 
 footer{

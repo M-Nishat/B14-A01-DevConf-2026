@@ -308,7 +308,7 @@ hr{
 }
 
 .schedule .highlight .day {
-    color: #FACC15;
+    color: #14B8A6; /* teal accent */
 }
 
 .schedule .highlight ul li {
@@ -316,4 +316,24 @@ hr{
 }
 
 
+
 /* AI end */
+
+footer .container{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1500px;
+    height: 100%;
+    align-items: center;
+}
+
+footer{
+    background-color: #0D1B2A;
+    height: 145px;
+    margin-top: 50px;
+}
+
+footer .right a{
+    margin: 10px;
+    text-decoration: none;
+}

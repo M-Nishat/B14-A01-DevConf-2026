@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    color: #575757;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1500px;
+    margin: 20px auto;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+}
+
+.common-btn{
+    background-color: #1D4ED8;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 5px;
+}
